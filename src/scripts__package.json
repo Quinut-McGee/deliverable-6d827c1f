@@ -1,0 +1,21 @@
+{
+  "name": "near-token-launch-scripts",
+  "version": "1.0.0",
+  "description": "Deployment and transfer scripts for NEP-141 fungible token on NEAR Protocol",
+  "private": true,
+  "scripts": {
+    "deploy": "ts-node deploy.ts",
+    "transfer": "ts-node transfer.ts"
+  },
+  "dependencies": {
+    "near-cli": "^4.0.13"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
